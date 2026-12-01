@@ -3,7 +3,7 @@
   "target": "skin",
   "model": 271,
   "kind": "livery",
-  "github": "https://github.com/InfinityPR/SAFG-World/pull/5",
+  "github": "https://github.com/InfinityPR/SAFG-World/pull/45",
   "textures": ["ryder"],
   "image": "ryder-skin-v1.png",
   "uniform": "gTexture"
