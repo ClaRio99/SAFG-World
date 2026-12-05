@@ -2,7 +2,7 @@
   "target": "skin",
   "model": 180,
   "kind": "livery",
-  "github": "https://github.com/InfinityPR/SAFG-World/pull/PR_NUMBER",
+  "github": "https://github.com/InfinityPR/SAFG-World/pull/54",
   "textures": ["tattoo"],
   "image": "tattoo.png",
   "uniform": "gTexture"
